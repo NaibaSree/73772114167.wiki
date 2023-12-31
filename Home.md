@@ -15,4 +15,6 @@ I had learnt about Jenkins, which is a powerful tool for deployment
 
 I had created a basic React app which had successfully run in my ubuntu desktop
 ![WhatsApp Image 2023-12-31 at 21 01 12_8a402c43](https://github.com/NaibaSree/73772114167/assets/112084996/94120efb-ad87-4e12-970a-289d7030eb42)
+![WhatsApp Image 2023-12-31 at 21 01 13_b79d10e0](https://github.com/NaibaSree/73772114167/assets/112084996/94b75443-3bae-4759-baa2-2b91ba925b25)
+
 
